@@ -4,6 +4,7 @@
     "displayName": "SVG Icon Exporter",
     "description": "Editor window that browses the Iconify catalog (200k+ open icons) and exports icons as PNG sprites, styled by reusable Icon Style presets.",
     "unity": "6000.3",
+    "license": "MIT",
     "author": {
         "name": "Delanord Squares"
     },
